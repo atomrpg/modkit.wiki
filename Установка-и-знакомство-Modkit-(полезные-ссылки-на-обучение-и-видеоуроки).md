@@ -4,3 +4,6 @@
 *  **Канал на youtube с видеоуроками:** [ссылка](https://www.youtube.com/channel/UCKshSkwZiynYP3mSTT76vsQ)
 *  **Проект с моделями и ресурсами из видеоуроков:** [ссылка](https://github.com/atomrpg/modkit/tree/video_tutorial_example)
 *  **Текстовая инструкция по модкиту с изображениями:** [ссылка](https://steamcommunity.com/sharedfiles/filedetails/?id=1713655141)
+*  **Ссылка на группу в дискорде:** [ссылка](https://discord.gg/qGxSSwGgTh)
+
+_Найденные ошибки и вопросы по модкиту, можно задавать и писать в дискорд канале [ссылка](https://discord.gg/qGxSSwGgTh)_
