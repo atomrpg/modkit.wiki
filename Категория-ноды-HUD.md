@@ -6,6 +6,6 @@
 
 > **HudTargetInfo** - вызывает плашку-инфо над объектом (_HPBar, CharacterHP, ObjectHP_)
 
-> **Inputvibration** - 
+> **Inputvibration** - Вибрирует d-pad указанное время.
 
 > **ShowPDAWorldMap**- открыть глобальную карту.
