@@ -4,7 +4,7 @@
 
 > **HudCutScene** - скрыть весь интерфейс. Есть чек бокс - скрыть интерфейс на время катсцены.
 
-> **HudTargetInfo** - вызывает плашку-инфо над объектом
+> **HudTargetInfo** - вызывает плашку-инфо над объектом (HPBar, CharacterHP, ObjectHP,)
 
 > **Inputvibration** - 
 
