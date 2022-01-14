@@ -89,6 +89,27 @@
 
 > **ShowPDAWorldMap**- открыть глобальную карту.
 
+# Категория Time
+
+Данная категория отвечает за время в игре.
+
+**CompareTimeDate** - 
+
+**DayNight** - 
+
+**HasTimeDateCome** - 
+
+**IsDayNumber**-
+
+**Scrolltime**-
+
+**SetMidNightTime**-
+
+**TimeDatePeriod**-
+
+**TimeDateTrigger**-
+
+
 # Категория Spawn
 
 > **AddSpawnPoint** - добавляет точку спавна на карту где: _SpawnName_ - имя точки. _Position_ - координаты на карте _X,Y,Z_. _Rotation_ - поворот точки.
