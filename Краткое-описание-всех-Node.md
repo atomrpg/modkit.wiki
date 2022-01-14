@@ -121,41 +121,39 @@
 
 > **PlayerLevelOut** - игрок уходит с локации.
 
-> PlayerOverlap -
+> **PlayerOverlap** -
 
-> PlayerRemovePerk -
+> **PlayerRemovePerk** - удалить перк у ГГ.
 
-> PlayerResetCondition -
+> **PlayerResetCondition** - Сбросить состояния 
 
-> PlayerResetHunger -
+> **PlayerResetHunger** - сбросить голод.
 
-> PlayerResetNotifications -
+> **PlayerResetNotifications** -
 
-> PlayerResetWorldTime -
+> **PlayerResetWorldTime** - сбросить время.
 
-> PlayerRolling -
+> **PlayerRolling** - кидает кубик и выдает через whoop сколько вышло.
 
-> PlayerSetName -
+> **PlayerSetName** - установить имя.
 
-> PlayerSetWorldPos -
+> **PlayerSetWorldPos** - установить позицию игрока на глобальной карте.
 
-> PlayerSkipTurn -
+> **PlayerSkipTurn** - игрок пропускает ход.
 
-> PlayerToLocation -
+> **PlayerToLocation** - переместить игрока на локацию
 
-> PlayerWait -
+> **PlayerWait** - ожидание.
 
-> PlayerWaitStun -
+> **PlayerWaitStun** - ожидание в стане.
 
-> PlayerWhereMapLocation -
+> **PlayerWhereMapLocation** - проверка локации где находится игрок.
 
-> SetEncounterType -
+> **SetEncounterType** - устанавливает тип случайной встречи который произойдет следующим.
 
-> SetWorldMapEncounterTime -
+> **SetWorldMapEncounterTime** - время до срабатывания следующей случайной встречи
 
-> StopAnyAction -
-
-
+> **StopAnyAction** - остановить все действия.
 
 # Категория PlayerVehicle
 
