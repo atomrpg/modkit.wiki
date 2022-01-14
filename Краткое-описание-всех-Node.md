@@ -99,31 +99,31 @@ PlayerAlighTeamMate -
 
 PlayerFixPositionIfInObstacle - 
 
-PlayerGameDifficult -
+PlayerGameDifficult - проверяет на какой сложности запущена игра.
 
-PlayerHasClothes -
+PlayerHasClothes - есть ли на игроке одежда.
 
-PlayerHasCondition -
+PlayerHasCondition - висит ли что-то из списка в ноде на игроке (эффекты).
 
-PlayerHasEnemy -
+PlayerHasEnemy - есть ли враги на карте.
 
-PlayerHasHallucinations -
+PlayerHasHallucinations - Проверяет есть ли у игрока Галлюцинации 
 
-PlayerHasRecipe -
+PlayerHasRecipe - проверяет есть ли такой рецепт у ГГ.
 
-PlayerHasWeaponPerk -
+PlayerHasWeaponPerk - имеется ли у игрока определенный перк от оружия.
 
-PlayerHasZooMan -
+PlayerHasZooMan - имеет ли навык разделки животных.
 
-PlayerInDialog -
+PlayerInDialog - проверяет запущен ли сейчас диалог.
 
-PlayerIsVisible -
+PlayerIsVisible - проверяет видно ли игрока.
 
-PlayerLevelOut -
+PlayerLevelOut - игрок уходит с локации.
 
 PlayerOverlap -
 
-PlayerMapLocation -
+
 
 
 # Категория PlayerVehicle
