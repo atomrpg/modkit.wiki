@@ -93,7 +93,7 @@
 
 Данная категория отвечает за время в игре.
 
-**CompareTimeDate** - 
+**CompareTimeDate** - сравнивает 
 
 **DayNight** - 
 
@@ -108,6 +108,18 @@
 **TimeDatePeriod**-
 
 **TimeDateTrigger**-
+
+# Категория Sound
+
+> **EnableSound** - включить звук.
+
+> **HasPlayingSound** - проверка, играет ли сейчас звук?
+
+> **PlaySound** - проиграть звук.
+
+> **PlayUISound** - проиграть звук интерфейса
+
+> **StopSound** - остановить звук. 
 
 
 # Категория Spawn
