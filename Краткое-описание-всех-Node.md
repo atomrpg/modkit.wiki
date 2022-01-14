@@ -123,6 +123,37 @@ PlayerLevelOut - игрок уходит с локации.
 
 PlayerOverlap -
 
+PlayerRemovePerk -
+
+PlayerResetCondition -
+
+PlayerResetHunger -
+
+PlayerResetNotifications -
+
+PlayerResetWorldTime -
+
+PlayerRolling -
+
+PlayerSetName -
+
+PlayerSetWorldPos -
+
+PlayerSkipTurn -
+
+PlayerToLocation -
+
+PlayerWait -
+
+PlayerWaitStun -
+
+PlayerWhereMapLocation -
+
+SetEncounterType -
+
+SetWorldMapEncounterTime -
+
+StopAnyAction -
 
 
 
