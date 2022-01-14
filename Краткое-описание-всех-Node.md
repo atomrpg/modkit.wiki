@@ -61,6 +61,24 @@
 
 > **NotebookRemoveNote** - удалить уникальный глобальный ключ.
 
+# Категория PlayerVehicle
+
+IsCarAvailable - проверяет доступна ли машина.
+
+PlaceCar - разместить машину на точках.
+
+Player Vehicle On Location - 
+
+VehicleAddFuel - добавить топливо в автомобиль.
+
+VehicleDrive - 
+
+VehicleFuelFitInside-
+
+VehicleHasFuel - проверка есть ли топливо в машине.
+
+VehicleSetup - присваивает машине новый прото префаб (Можно сменить модель автомобиля этой нодой).
+
 # Категория Quest
 
 Данная категория отвечает за квесты в игре.
