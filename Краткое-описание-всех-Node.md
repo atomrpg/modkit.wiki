@@ -73,7 +73,7 @@ EncounterType - объявляет случайную встречу созда�
 
 HasHurt - проверяет ранен ли игрок.
 
-HasModifier - проверяет статы персонажа с учётом различных модификаторов от предметов и эффектов.
+HasModifier - проверяет все параметры персонажа с учётом различных модификаторов от предметов и эффектов.
 
 HasPlayerPerk -  проверяет есть ли такой перк у игрока.
 
@@ -91,11 +91,37 @@ PlayerAddPerk - добавить перк игроку.
 
 PlayerAddRecipe - добавить рецепт игроку
 
-PlayerAddStat - добавить стат игроку.
+PlayerAddStat - добавить характеристики игроку.
 
 PlayerAlighTeamMate - 
 
-PlayerFixPositionIfInObstacleNode - 
+PlayerFixPositionIfInObstacle - 
+
+PlayerGameDifficult -
+
+PlayerHasClothes -
+
+PlayerHasCondition -
+
+PlayerHasEnemy -
+
+PlayerHasHallucinations -
+
+PlayerHasRecipe -
+
+PlayerHasWeaponPerk -
+
+PlayerHasZooMan -
+
+PlayerInDialog -
+
+PlayerIsVisible -
+
+PlayerLevelOut -
+
+PlayerOverlap -
+
+PlayerMapLocation -
 
 
 # Категория PlayerVehicle
