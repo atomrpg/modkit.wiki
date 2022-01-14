@@ -133,19 +133,19 @@
 
 > **PlayerResetWorldTime** - сбросить время.
 
-> **PlayerRolling** - кидает кубик и выдает через whoop сколько вышло.
+> **PlayerRolling** - кидает кубик и выдает через whoop сколько выпало.
 
-> **PlayerSetName** - установить имя.
+> **PlayerSetName** - установить имя для ГГ.
 
 > **PlayerSetWorldPos** - установить позицию игрока на глобальной карте.
 
 > **PlayerSkipTurn** - игрок пропускает ход.
 
-> **PlayerToLocation** - переместить игрока на локацию
+> **PlayerToLocation** - переместить игрока на локацию.
 
-> **PlayerWait** - ожидание.
+> **PlayerWait** - ожидание игрока.
 
-> **PlayerWaitStun** - ожидание в стане.
+> **PlayerWaitStun** - ожидание пока пройдет стан.
 
 > **PlayerWhereMapLocation** - проверка локации где находится игрок.
 
