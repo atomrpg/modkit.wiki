@@ -109,6 +109,19 @@
 
 **TimeDateTrigger**-
 
+# Категория Relationship
+
+Данная категория отвечает за отношения между нпц, фракциями и ГГ.
+
+> **CharacterSetrelationShip** -
+
+> **FractionIsEnemyRelationShip** -
+
+> **FractionSetRelationShip** -
+
+> **SetRelationShipBetweenFractions** -
+
+
 # Категория Sound
 
 > **EnableSound** - включить звук.
