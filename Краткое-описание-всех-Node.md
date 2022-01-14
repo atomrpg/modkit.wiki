@@ -69,91 +69,91 @@
 
 > **BookSkill** - добавляется скилл игроку через систему книг (например для того чтоб действовал бонус от таланта на книги.)
 
-Dice - это нода броска костей - на неё напрямую влияет параметр Удачи ГГ. Шанс удачи указывает в ноде. 
+> **Dice** - это нода броска костей - на неё напрямую влияет параметр Удачи ГГ. Шанс удачи указывает в ноде. 
 
-EncounterType - объявляет случайную встречу созданную в ассете случайных встреч глобальной карты (Encounter). (_Например как в скрипте первой глобальной карты Z_1_)
+> **EncounterType** - объявляет случайную встречу созданную в ассете случайных встреч глобальной карты (Encounter). (_Например как в скрипте первой глобальной карты Z_1_)
 
-HasHurt - проверяет ранен ли игрок.
+> **HasHurt** - проверяет ранен ли игрок.
 
-HasModifier - проверяет все параметры персонажа с учётом различных модификаторов от предметов и эффектов.
+> **HasModifier** - проверяет все параметры персонажа с учётом различных модификаторов от предметов и эффектов.
 
-HasPlayerPerk -  проверяет есть ли такой перк у игрока.
+> **HasPlayerPerk** -  проверяет есть ли такой перк у игрока.
 
-HasSkill - проверяет скилы игрока без учета каких либо модификаторов.
+> **HasSkill** - проверяет скилы игрока без учета каких либо модификаторов.
 
-HasStat - проверяет хар-ки персонажа без учета каких либо модификаторов.
+> **HasStat** - проверяет хар-ки персонажа без учета каких либо модификаторов.
 
-HasTeamMate - проверяет находится ли данный персонаж в отряде ГГ.
+> **HasTeamMate** - проверяет находится ли данный персонаж в отряде ГГ.
 
-Heal - вылечить игрока (если делать в минус, то будет отнимать)
+> **Heal** - вылечить игрока (если делать в минус, то будет отнимать)
 
-IsFemale - проверка является ли ГГ Женским персонажем.
+> **IsFemale** - проверка является ли ГГ Женским персонажем.
 
-PlayerAddPerk - добавить перк игроку.
+> **PlayerAddPerk** - добавить перк игроку.
 
-PlayerAddRecipe - добавить рецепт игроку
+> **PlayerAddRecipe** - добавить рецепт игроку
 
-PlayerAddStat - добавить характеристики игроку.
+> **PlayerAddStat** - добавить характеристики игроку.
 
-PlayerAlighTeamMate - 
+> **PlayerAlighTeamMate** - 
 
-PlayerFixPositionIfInObstacle - 
+> **PlayerFixPositionIfInObstacle** - 
 
-PlayerGameDifficult - проверяет на какой сложности запущена игра.
+> **PlayerGameDifficult** - проверяет на какой сложности запущена игра.
 
-PlayerHasClothes - есть ли на игроке одежда.
+> **PlayerHasClothes** - есть ли на игроке одежда.
 
-PlayerHasCondition - висит ли что-то из списка в ноде на игроке (эффекты).
+> **PlayerHasCondition** - висит ли что-то из списка в ноде на игроке (эффекты).
 
-PlayerHasEnemy - есть ли враги на карте.
+> **PlayerHasEnemy** - есть ли враги на карте.
 
-PlayerHasHallucinations - Проверяет есть ли у игрока Галлюцинации 
+> **PlayerHasHallucinations** - Проверяет есть ли у игрока Галлюцинации 
 
-PlayerHasRecipe - проверяет есть ли такой рецепт у ГГ.
+> **PlayerHasRecipe** - проверяет есть ли такой рецепт у ГГ.
 
-PlayerHasWeaponPerk - имеется ли у игрока определенный перк от оружия.
+> **PlayerHasWeaponPerk** - имеется ли у игрока определенный перк от оружия.
 
-PlayerHasZooMan - имеет ли навык разделки животных.
+> **PlayerHasZooMan** - имеет ли навык разделки животных.
 
-PlayerInDialog - проверяет запущен ли сейчас диалог.
+> **PlayerInDialog** - проверяет запущен ли сейчас диалог.
 
-PlayerIsVisible - проверяет видно ли игрока.
+> **PlayerIsVisible** - проверяет видно ли игрока.
 
-PlayerLevelOut - игрок уходит с локации.
+> **PlayerLevelOut** - игрок уходит с локации.
 
-PlayerOverlap -
+> PlayerOverlap -
 
-PlayerRemovePerk -
+> PlayerRemovePerk -
 
-PlayerResetCondition -
+> PlayerResetCondition -
 
-PlayerResetHunger -
+> PlayerResetHunger -
 
-PlayerResetNotifications -
+> PlayerResetNotifications -
 
-PlayerResetWorldTime -
+> PlayerResetWorldTime -
 
-PlayerRolling -
+> PlayerRolling -
 
-PlayerSetName -
+> PlayerSetName -
 
-PlayerSetWorldPos -
+> PlayerSetWorldPos -
 
-PlayerSkipTurn -
+> PlayerSkipTurn -
 
-PlayerToLocation -
+> PlayerToLocation -
 
-PlayerWait -
+> PlayerWait -
 
-PlayerWaitStun -
+> PlayerWaitStun -
 
-PlayerWhereMapLocation -
+> PlayerWhereMapLocation -
 
-SetEncounterType -
+> SetEncounterType -
 
-SetWorldMapEncounterTime -
+> SetWorldMapEncounterTime -
 
-StopAnyAction -
+> StopAnyAction -
 
 
 
@@ -209,21 +209,21 @@ StopAnyAction -
 
 Данная категория отвечает за время в игре.
 
-**CompareTimeDate** - сравнивает 
+> **CompareTimeDate** - сравнивает 
 
-**DayNight** - проверяет день или ночь и идёт по ветке согласно текущему состоянию дня.
+> **DayNight** - проверяет день или ночь и идёт по ветке согласно текущему состоянию дня.
 
-**HasTimeDateCome** - 
+> **HasTimeDateCome** - 
 
-**IsDayNumber**- проверяет какой сегодня день и если соответствует выбранному продолжает работу ноды, что идут после неё.
+> **IsDayNumber**- проверяет какой сегодня день и если соответствует выбранному продолжает работу ноды, что идут после неё.
 
-**Scrolltime**- мотает время в игре, можно выбрать тип промотки (_Часы, дни, недели_) и указать на сколько мотать.
+> **Scrolltime**- мотает время в игре, можно выбрать тип промотки (_Часы, дни, недели_) и указать на сколько мотать.
 
-**SetMidNightTime**- установить темное время суток.
+> **SetMidNightTime**- установить темное время суток.
 
-**TimeDatePeriod**-
+> **TimeDatePeriod**-
 
-**TimeDateTrigger**-
+> **TimeDateTrigger**-
 
 # Категория Relationship
 
