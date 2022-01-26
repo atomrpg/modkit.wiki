@@ -135,13 +135,18 @@ CharacterDamage - наносит повреждение цели.
 CharacterExists - 
 CharacterFollowTo - следовать за кем либо.
 CharacterGoAway - персонаж покидает локацию.
-CharacterHandHasWeapon -
-CharacterHasEffect -
-CharacterHasEquipItem -
-CharacterHasEquipType -
-CharacterHasHurt -
-CharacterHasPerk -
-CharacterHeal -
+CharacterHandHasWeapon - имеется ли какое оружие в руках персонажа?
+CharacterHasEffect - есть ли эффекты?
+CharacterHasEquipItem - Экипирован предмет?
+CharacterHasEquipType - Экипирован предмет определенного типа?
+CharacterHasHurt - персонаж ранен?
+CharacterHasPerk - персонаж имеет такой-то перк.
+CharacterHeal - вылечить персонажа.
+CharacterInBattle - персонаж в бою?
+CharacterInDialog - персонаж ведёт диалог?
+CharacterInIdle - персонаж в ожидании?
+CharacterInOut - Персонаж  входит в локацию или уходит.
+
 
 
 
