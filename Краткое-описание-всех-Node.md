@@ -122,69 +122,143 @@
 
 # Категория Character
 
-> AreAllAroundDead - проверяет мертвы ли все в указанной фракции на карте.
-> CharacterAddEffect - добавляет эффект указанному персонажу.
-> CharacterAddExpNode - добавляет опыт указанному персонажу.
-> CharacterAddPerkNode - добавляет перк указанному персонажу.
-> CharacterAddResults - выдает результат игры в определенном направлении (из статистики по игре)
-> CharacterAddSpecPoints - добавляет очко таланта указанному персонажу
-> CharacterAttackNode - атаковать цель
-> CharacterCapsNode- переопределение роли существа (например добавление персонажа в отряд игрока)
-> CharacterClearEffectsNode - удаляет эффекты у цели.
-> CharacterDamage - наносит повреждение цели.
-> CharacterExists - 
-> CharacterFollowTo - следовать за кем либо.
-> CharacterGoAway - персонаж покидает локацию.
-> CharacterHandHasWeapon - имеется ли какое оружие в руках персонажа?
-> CharacterHasEffect - есть ли эффекты?
-> CharacterHasEquipItem - Экипирован предмет?
-> CharacterHasEquipType - Экипирован предмет определенного типа?
-> CharacterHasHurt - персонаж ранен?
-> CharacterHasPerk - персонаж имеет такой-то перк.
-> CharacterHeal - вылечить персонажа.
-> CharacterInBattle - персонаж в бою?
-> CharacterInDialog - персонаж ведёт диалог?
-> CharacterInIdle - персонаж в ожидании?
-> CharacterInOut - Персонаж  входит в локацию или уходит.
-CharacterInvalidateAllSlots - проверить все слоты персонажа
-CharacterIsDead - персонаж мертв?
-CharacterIsEnemy - персонаж враг ?
-CharacterIsFemale персонаж женского пола?
-CharacterIsInState - проверяет не находится ли персонаж под указанным стейтом.
-CharacterIsStayOnOneOfPoint -
-CharacterIsStayOnPoint -
-CharacterKillHim - персонаж убивает другого указанного персонажа
-CharacterKill - убить указанного персонажа
-CharacterMoveMultiplier - увеличение скорость передвижения персонажа
-CharacterMoveTo -персонаж двигается к точке
-CharacterMoveToRandom - персонаж случайно двигается по точкам (например как патруль на картах)
-CharacterNeedUpdate - перезапускает бехав у персонажа
-CharacterPatrol - патруль
-CharacterRandomIdle - запускает случайное состояние ожидания
-CharacterRegimentEquip - персонаж самостоятельно посмотрит экипировку что есть у него в инвентаре, и оденет подходящую 
-CharacterRemoveEffect - удалить эффект с персонажа
-CharacterRemove - удалить персонажа
-CharacterResetBackPosition - сбрасывает точку возврата персонажа
-CharacterRotateTo - повернуть персонажа
-CharacterSetAIBehavior - установить новый бехав для ИИ
-CharacterSetAsDead - устанавливает что персонаж мёртв
-CharacterSetCanFollow - установить персонаж может следовать
-CharacterSetItem - выдать итем персонажу
-CharacterSetState -  установить состояние
-CharacterShootlHim  - сделать выстрел в персонажа
-CharacterShootToPoint  -сделать выстрел в точку
-CharacterSleep  - отправить в сон
-CharacterState  - состояние персонажа
-CharacterStop - остановить персонажа
-CharacterStun  - устанавливает персонажа в состояния оглушения
-CharacterSwing - персонаж двигается в радиусе 5 клеток
-CharacterSwitchShotMode - переключает режим стрельбы у персонажа
-CharacterSwitchWeapon - сменить оружие у персонажа
-CharacterTake - персонаж подберет лут
-CharacterTeleport  - телепортировать персонажа
-CharacterTeleportRandom - телепортировать персонажа на одну из случайно выбранных точек
-CharacterWaitAnimation - персонаж ожидает указанную анимацию
-CharacterWakeup - персонаж подымается от какого либо состояния
+> **AreAllAroundDead** - проверяет мертвы ли все в указанной фракции на карте.
+
+> **CharacterAddEffect** - добавляет эффект указанному персонажу.
+
+> **CharacterAddExp**  - добавляет опыт указанному персонажу.
+
+> **CharacterAddPerk**  - добавляет перк указанному персонажу.
+
+> **CharacterAddResults** - выдает результат игры в определенном направлении (из статистики по игре)
+
+> **CharacterAddSpecPoints** - добавляет очко таланта указанному персонажу
+
+> **CharacterAttackNode** - атаковать цель
+
+> **CharacterCapsNode**- переопределение роли существа (например добавление персонажа в отряд игрока)
+
+> **CharacterClearEffectsNode** - удаляет эффекты у цели.
+
+> **CharacterDamage** - наносит повреждение цели.
+
+> **CharacterExists** - 
+
+> **CharacterFollowTo** - следовать за кем либо.
+
+> **CharacterGoAway** - персонаж покидает локацию.
+
+> **CharacterHandHasWeapon** - имеется ли какое оружие в руках персонажа?
+
+> **CharacterHasEffect** - есть ли эффекты?
+
+> **CharacterHasEquipItem** - Экипирован предмет?
+
+> **CharacterHasEquipType** - Экипирован предмет определенного типа?
+
+> **CharacterHasHurt** - персонаж ранен?
+
+> **CharacterHasPerk** - персонаж имеет такой-то перк.
+
+> **CharacterHeal** - вылечить персонажа.
+
+> **CharacterInBattle** - персонаж в бою?
+
+> **CharacterInDialog** - персонаж ведёт диалог?
+
+> **CharacterInIdle** - персонаж в ожидании?
+
+> **CharacterInOut** - Персонаж  входит в локацию или уходит.
+
+> **CharacterInvalidateAllSlots** - проверить все слоты персонажа
+
+> **CharacterIsDead** - персонаж мертв?
+
+> **CharacterIsEnemy** - персонаж враг ?
+
+> **CharacterIsFemale** персонаж женского пола?
+
+> **CharacterIsInState** - проверяет не находится ли персонаж под указанным стейтом.
+
+> **CharacterIsStayOnOneOfPoint** -
+
+> **CharacterIsStayOnPoint** -
+
+> **CharacterKillHim** - персонаж убивает другого указанного персонажа
+
+> **CharacterKill** - убить указанного персонажа
+
+> **CharacterMoveMultiplier** - увеличение скорость передвижения персонажа
+
+> **CharacterMoveTo** -персонаж двигается к точке
+
+> **CharacterMoveToRandom** - персонаж случайно двигается по точкам (например как патруль на картах)
+
+> **CharacterNeedUpdate** - перезапускает бехав у персонажа
+
+> **CharacterPatrol** - патруль
+
+> **CharacterRandomIdle** - запускает случайное состояние ожидания
+
+> **CharacterRegimentEquip** - персонаж самостоятельно посмотрит экипировку что есть у него в инвентаре, и оденет подходящую 
+
+> **CharacterRemoveEffect** - удалить эффект с персонажа
+
+> **CharacterRemove** - удалить персонажа
+
+> **CharacterResetBackPosition** - сбрасывает точку возврата персонажа
+
+> **CharacterRotateTo** - повернуть персонажа
+
+> **CharacterSetAIBehavior** - установить новый бехав для ИИ
+
+> **CharacterSetAsDead** - устанавливает что персонаж мёртв
+
+> **CharacterSetCanFollow** - установить персонаж может следовать
+
+> **CharacterSetItem** - выдать итем персонажу
+
+> **CharacterSetState** -  установить состояние
+
+> **CharacterShootlHim**  - сделать выстрел в персонажа
+
+> **CharacterShootToPoint**  -сделать выстрел в точку
+
+> **CharacterSleep**  - отправить в сон
+
+> **CharacterState**  - состояние персонажа
+
+> **CharacterStop** - остановить персонажа
+
+> **CharacterStun**  - устанавливает персонажа в состояния оглушения
+
+> **CharacterSwing** - персонаж двигается в радиусе 5 клеток
+
+> **CharacterSwitchShotMode** - переключает режим стрельбы у персонажа
+
+> **CharacterSwitchWeapon** - сменить оружие у персонажа
+
+> **CharacterTake** - персонаж подберет лут
+
+> **CharacterTeleport**  - телепортировать персонажа
+
+> **CharacterTeleportRandom** - телепортировать персонажа на одну из случайно выбранных точек
+
+> **CharacterWaitAnimation** - персонаж ожидает указанную анимацию
+
+> **CharacterWakeup** - персонаж подымается от какого либо состояния
+
+> **CharacterActive** - активировать персонажа
+
+> **CharacterKillAll** - убить всех персонажей определенной фракции.
+
+> **CharactersRemove** - удаляет персонажей 
+
+> **HasEnemyAround** - есть ли враги?
+
+> **Reset Characeter** - сброс персонажа на первоначальное состояние (в том числе уровень и хар-ки)
+
+> **Reset Creature** -  сброс Кричера до первоначального состояния.
 
 # Категория Dialog
 
