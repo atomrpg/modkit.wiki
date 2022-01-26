@@ -314,6 +314,39 @@
 
 Отвечает за ожидающие ноды. Они при загрузке не исполняются пока не будут выполнены условия ноды.
 
+> **CharacterConsumableApply** - персонаж использует потребляемый предмет
+
+> **CharacterDistanceTrigger** - срабатывает если персонаж подошел слишком близко или отошел далеко.
+
+> **CharacterKillEvent**  - срабатывает при убийстве указанного персонажа
+
+> **DestroyDestructible** - уничтожить разрушаемый объект
+
+> **GamepadEvent** - ожидает нажатие определенной клавиши с геймпада
+
+> **KeyboardEvent** - ожидает нажатие определенной клавиши с клавиатуры
+
+> **OnChangeDaytimeEvent** - ожидает изменения времени суток
+
+> **OnCharacterWantBattleEvent** - ждет начала битвы
+
+> **OnDialogEvent** - ждет начала диалога
+
+> **OnLockInteractEvent** -
+
+> **OnMinuteTimeEvent** -
+
+> **OnTakeItemEvent** - событие при получении предмета
+
+> **OnTryStealEvent** - событие если предмет украдет
+
+> **OnVehicleFuelFinishEvent** - если топливо в машине закончилось
+
+> **PlayerTakeItemEvent** - игрок получает предмет
+
+> **StunEvent** - игрок в находится в стане
+
+
 
 # Категория Keyword
 
