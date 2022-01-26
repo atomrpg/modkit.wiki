@@ -366,6 +366,23 @@
 
 # Категория Interactive
 
+> **AnimTrigger** - установить определенную анимацию через триггер
+
+> **InteractiveBegin** - начать интерактив
+
+> **InteractiveInfo** -
+
+> **InteractiveNone** - если интерактив не трогают 
+
+> **InteractiveRepair** -
+
+> **InteractiveScience** -
+
+> **InteractiveShowPocket** -
+
+> **InteractiveUse** - интерактив запуститься если на него нажмет игрок в игре.
+
+> **Tryrepair** - 
 
 # Категория Keyword
 
@@ -536,11 +553,11 @@
 
 Данная категория отвечает за отношения между нпц, фракциями и ГГ.
 
-> **CharacterSetrelationShip** -
+> **CharacterSetrelationShip** - установить для персонажа отношения с фракцией
 
-> **FractionIsEnemyRelationShip** -
+> **FractionIsEnemyRelationShip** -  фракция является ли врагом другой фракции?
 
-> **FractionSetRelationShip** -
+> **FractionSetRelationShip** - установить отношения между фракциями
 
 > **SetRelationShipBetweenFractions** -
 
