@@ -22,9 +22,9 @@
 
 >**PlayAnim** - проиграть определенную анимацию.
 
->**SetAnimationOverride** -
+>**SetAnimationOverride** - заменяет дерево анимации
 
->**SetAnimationOverrideList** -
+>**SetAnimationOverrideList** - 
 
 >**TriggerAnim** - 
 
