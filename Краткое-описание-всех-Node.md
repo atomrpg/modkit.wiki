@@ -129,7 +129,7 @@
 
 > **PlayerResetHunger** - сбросить голод.
 
-> **PlayerResetNotifications** -
+> **PlayerResetNotifications** - сбрасывает с игрока все состояния.
 
 > **PlayerResetWorldTime** - сбросить время.
 
