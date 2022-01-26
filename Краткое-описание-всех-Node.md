@@ -167,9 +167,9 @@
 
 > **VehicleAddFuel** - добавить топливо в автомобиль.
 
-> **VehicleDrive** - 
+> **VehicleDrive** - игрок за рулем автомобиля на карте.
 
-> **VehicleFuelFitInside**-
+> **VehicleFuelFitInside**- проверяет сколько топлива в баке автомобиля.
 
 > **VehicleHasFuel** - проверка есть ли топливо в машине.
 
