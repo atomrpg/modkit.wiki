@@ -51,6 +51,17 @@ Selector - последовательный выбор
 Sequence - последовательная нода
 
 ## Decorator
+**CanAttack** - Может Атаковать?
+**Failer** - промах, ошибка.
+**HasPanic** - в панике
+**Inverter** - инвертер
+**IsRandomAttackPrimary** - случайная атака первичным оружием?
+**IsTeammate** - это напарник?
+**IsTurnBegin** - ход начался?
+**PlayStateFromBehavior** -
+**RandomDecorator** - 
+**Repeater** - повторить
+**Succeed** - действие успешно
 
 ## Leaf
 
