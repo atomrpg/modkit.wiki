@@ -40,7 +40,7 @@
 
 # Категория Behavior
 
-Отвечает за поведение персонажей и существ в бою.
+Отвечает за поведение персонажей и существ в бою. 
 
 **BehaviorState** - _скрипт поведения начинается с этой ноды._
 
@@ -119,6 +119,34 @@
 > **WaitTime** - ожидание в секундах.
 
 > **WaitTurn** - ожидание хода. 
+
+# Категория Character
+
+AreAllAroundDead - проверяет мертвы ли все в указанной фракции на карте.
+CharacterAddEffect - добавляет эффект указанному персонажу.
+CharacterAddExpNode - добавляет опыт указанному персонажу.
+CharacterAddPerkNode - добавляет перк указанному персонажу.
+CharacterAddResults - выдает результат игры в определенном направлении (из статистики по игре)
+CharacterAddSpecPoints - добавляет очко таланта указанному персонажу
+CharacterAttackNode - атаковать цель
+CharacterCapsNode- переопределение роли существа (например добавление персонажа в отряд игрока)
+CharacterClearEffectsNode - удаляет эффекты у цели.
+CharacterDamage - наносит повреждение цели.
+CharacterExists - 
+CharacterFollowTo - следовать за кем либо.
+CharacterGoAway - персонаж покидает локацию.
+CharacterHandHasWeapon -
+CharacterHasEffect -
+CharacterHasEquipItem -
+CharacterHasEquipType -
+CharacterHasHurt -
+CharacterHasPerk -
+CharacterHeal -
+
+
+
+
+
 
 # Категория Dialog
 
