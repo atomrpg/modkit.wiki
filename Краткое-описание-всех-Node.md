@@ -46,26 +46,65 @@ BehaviorState - скрипт поведения начинается с этой
 
 ## Composite
 
-Parallel - параллельный запуск
-Selector - последовательный выбор
-Sequence - последовательная нода
+> **Parallel** - параллельный запуск
+
+> **Selector** - последовательный выбор
+
+> **Sequence** - последовательная нода
 
 ## Decorator
-**CanAttack** - Может Атаковать?
-**Failer** - промах, ошибка.
-**HasPanic** - в панике
-**Inverter** - инвертер
-**IsRandomAttackPrimary** - случайная атака первичным оружием?
-**IsTeammate** - это напарник?
-**IsTurnBegin** - ход начался?
-**PlayStateFromBehavior** -
-**RandomDecorator** - 
-**Repeater** - повторить
-**Succeed** - действие успешно
+
+> **CanAttack** - Может Атаковать?
+
+> **Failer** - промах, ошибка.
+
+> **HasPanic** - в панике
+
+> **Inverter** - инвертер
+
+> **IsRandomAttackPrimary** - случайная атака первичным оружием?
+
+> **IsTeammate** - это напарник?
+
+> **IsTurnBegin** - ход начался?
+
+> **PlayStateFromBehavior** -
+
+> **RandomDecorator** - 
+
+> **Repeater** - повторить
+
+> **Succeed** - действие успешно
 
 ## Leaf
 
+AddKey- добавить ключ.
 
+Attack - атаковать
+
+BehaviorHeal - лечение
+
+CheсkHeal - проверка на требуется ли лечение
+
+CheckHP - проверить уровень хп в % и действия после на выбор
+
+DebugLog - нода служит для отслеживания работы бехава ИИ
+
+FindAttackPosition - поиск удобной позиции для атаки по заданным параметрам в ноде
+
+FindBestTarget - поиск лучшей цели для атаки по которой можно попасть.
+
+FindRandomFreeNodeInRange-
+
+HasAPForAttack -имеются ли очки действий для атаки
+
+HasKey - проверка ключа.
+
+MoveToTarget - двигаться к цели.
+
+ProcessPanic - запуск паники на цель.
+
+RemoveKey - удалить ключ
 
 
 
