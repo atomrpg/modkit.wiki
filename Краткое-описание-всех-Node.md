@@ -691,6 +691,17 @@
 
 > **QuestStatus** - три проверки. Активен ли квест\Квест выполнен\Квест ещё не взят.
 
+# Категория Relationship
+
+Данная категория отвечает за отношения между нпц, фракциями и ГГ.
+
+> **CharacterSetrelationShip** - установить для персонажа отношения с фракцией
+
+> **FractionIsEnemyRelationShip** -  фракция является ли врагом другой фракции?
+
+> **FractionSetRelationShip** - установить отношения между фракциями
+
+> **SetRelationShipBetweenFractions** -
 
 # Категория Time
 
@@ -711,19 +722,6 @@
 > **TimeDatePeriod**-
 
 > **TimeDateTrigger**-
-
-# Категория Relationship
-
-Данная категория отвечает за отношения между нпц, фракциями и ГГ.
-
-> **CharacterSetrelationShip** - установить для персонажа отношения с фракцией
-
-> **FractionIsEnemyRelationShip** -  фракция является ли врагом другой фракции?
-
-> **FractionSetRelationShip** - установить отношения между фракциями
-
-> **SetRelationShipBetweenFractions** -
-
 
 # Категория Sound
 
